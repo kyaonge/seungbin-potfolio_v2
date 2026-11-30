@@ -2857,3 +2857,13 @@ body.intro-open { overflow: hidden; }
     .intro-graph #intro-radar, .intro-graph .intro-skill-labels, .intro-graph > p { grid-column: 1; grid-row: auto; }
     .intro-graph .intro-skill-labels { grid-template-columns: repeat(3,minmax(0,1fr)); }
 }
+
+/* Opening film and first portfolio section */
+#intro-experience { grid-template-rows: auto minmax(0, 1fr) auto; }
+#intro-experience .intro-topbar { display: flex; justify-content: space-between; }
+#intro-enter { color: var(--graphic-blue); }
+.film-caption { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 24px; padding: 14px clamp(16px, 4vw, 56px); }
+.film-caption h1 { margin: 0; font-size: clamp(18px, 2.2vw, 32px); line-height: 1.35; word-break: keep-all; }
+.film-caption a, .ai-capability-tools a { color: var(--graphic-blue); text-underline-offset: 3px; }
+#portfolio-content { padding-top: var(--header-h); }
+#portfolio-content > .retouch-section { margin: 0; padding: clamp(32px, 5vw, 80px) max(5vw, calc((100vw - 1180px) / 2)); }
