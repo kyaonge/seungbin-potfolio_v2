@@ -594,6 +594,22 @@
         </section>
     </div>
 
+    <section class="retouch-section" aria-labelledby="retouch-title">
+        <h3 id="retouch-title">AI 생성물 보정 작업</h3>
+        <p>포토샵을 통한 소재 퀄리티 업</p>
+        <div class="retouch-previews">
+            <button type="button" class="retouch-preview" data-retouch-open="0" aria-label="보정 전 이미지 확대" aria-haspopup="dialog">
+                <img src="보정(원본).png" alt="보정 전: 얼굴에 노이즈와 거친 피부 질감이 남은 AI 생성 이미지" loading="lazy">
+                <span>보정 전</span>
+            </button>
+            <button type="button" class="retouch-preview" data-retouch-open="1" aria-label="보정 후 이미지 확대" aria-haspopup="dialog">
+                <img src="보정(작업본).png" alt="보정 후: 노이즈와 피부 질감을 정리한 이미지" loading="lazy">
+                <span>보정 후</span>
+            </button>
+        </div>
+        <p class="retouch-hint">클릭하여 확대 · 다시 클릭하면 전·후 전환</p>
+    </section>
+
     <section id="video-reel" class="video-reel-section" data-search-exclude>
         <div class="video-reel-header">
             <div>
@@ -618,35 +634,20 @@
         </div>
     </section>
 
-    <section class="retouch-section" aria-labelledby="retouch-title">
-                    <h3 id="retouch-title">AI 생성물 보정 작업</h3>
-                    <p>포토샵을 통한 소재 퀄리티 업</p>
-                    <div class="retouch-previews">
-                        <button type="button" class="retouch-preview" data-retouch-open="0" aria-label="보정 전 이미지 확대" aria-haspopup="dialog">
-                            <img src="보정(원본).png" alt="보정 전: 얼굴에 노이즈와 거친 피부 질감이 남은 AI 생성 이미지" loading="lazy">
-                            <span>보정 전</span>
-                        </button>
-                        <button type="button" class="retouch-preview" data-retouch-open="1" aria-label="보정 후 이미지 확대" aria-haspopup="dialog">
-                            <img src="보정(작업본).png" alt="보정 후: 노이즈와 피부 질감을 정리한 이미지" loading="lazy">
-                            <span>보정 후</span>
-                        </button>
-                    </div>
-                    <p class="retouch-hint">클릭하여 확대 · 다시 클릭하면 전·후 전환</p>
-                    <div class="retouch-blender">
-                        <h4>Blender 3D 공간 레퍼런스</h4>
-                        <p><strong>Claude Code 기반 3D 공간 구축</strong> · 레퍼런스 활용으로 생성 이미지 완성도 향상</p>
-                        <div class="retouch-previews">
-                            <button type="button" class="retouch-preview" data-blender-open="0" aria-label="신한금융플러스 교육장 전경 확대" aria-haspopup="dialog">
-                                <img src="assets/img/blender_1.jpg" alt="Blender로 구현한 신한금융플러스 교육장 전경" loading="lazy">
-                                <span>교육장 전경</span>
-                            </button>
-                            <button type="button" class="retouch-preview" data-blender-open="1" aria-label="신한금융플러스 교육장 세부 공간 확대" aria-haspopup="dialog">
-                                <img src="assets/img/blender_2.jpg" alt="Blender로 구현한 신한금융플러스 교육장 로고와 장비 공간" loading="lazy">
-                                <span>교육장 세부 공간</span>
-                            </button>
-                        </div>
-                    </div>
-                </section>
+    <section class="retouch-section" aria-labelledby="blender-section-title">
+        <h3 id="blender-section-title">Blender 3D 공간 레퍼런스</h3>
+        <p><strong>Claude Code 기반 3D 공간 구축</strong> · 레퍼런스 활용으로 생성 이미지 완성도 향상</p>
+        <div class="retouch-previews">
+            <button type="button" class="retouch-preview" data-blender-open="0" aria-label="신한금융플러스 교육장 전경 확대" aria-haspopup="dialog">
+                <img src="assets/img/blender_1.jpg" alt="Blender로 구현한 신한금융플러스 교육장 전경" loading="lazy">
+                <span>교육장 전경</span>
+            </button>
+            <button type="button" class="retouch-preview" data-blender-open="1" aria-label="신한금융플러스 교육장 세부 공간 확대" aria-haspopup="dialog">
+                <img src="assets/img/blender_2.jpg" alt="Blender로 구현한 신한금융플러스 교육장 로고와 장비 공간" loading="lazy">
+                <span>교육장 세부 공간</span>
+            </button>
+        </div>
+    </section>
 
     <footer>
         <h2>Let's Make the Next Story.</h2>
