@@ -2899,3 +2899,31 @@ body.intro-open { overflow: hidden; }
     .folder-edge { width: 36px; height: 54px; }
     #portfolio-content .folder-track { padding-inline: 40px; scroll-padding-inline: 40px; }
 }
+
+/* Compact tool previews and direct interaction feedback. */
+.program-showcase-list .program-shot img {
+    width: 100%;
+    height: 190px;
+    max-height: 190px;
+    aspect-ratio: auto;
+    object-fit: contain;
+}
+.folder-edge, .career-card, .mode-tab, #intro-enter, .intro-reopen {
+    touch-action: manipulation;
+    transition: transform 140ms cubic-bezier(.22,1,.36,1), background-color 140ms ease, border-color 140ms ease;
+}
+.folder-edge:active, .career-card:active, .mode-tab:active, #intro-enter:active, .intro-reopen:active {
+    transform: scale(.97);
+    transition-duration: 0ms;
+}
+#portfolio-content .folder-card { transition: border-color 180ms ease, box-shadow 180ms ease; }
+@media (hover: hover) and (pointer: fine) {
+    .folder-edge:not(:disabled):hover { transform: translateY(-2px); }
+    .folder-edge:not(:disabled):active { transform: scale(.97); }
+}
+@media (max-width: 760px) {
+    .program-showcase-list .program-shot img { height: 160px; max-height: 160px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .folder-edge, .career-card, .mode-tab, #intro-enter, .intro-reopen { transform: none !important; transition: none !important; }
+}
