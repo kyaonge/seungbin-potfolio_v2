@@ -2927,3 +2927,17 @@ body.intro-open { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
     .folder-edge, .career-card, .mode-tab, #intro-enter, .intro-reopen { transform: none !important; transition: none !important; }
 }
+
+.banner-before-tools { margin-block: clamp(32px, 5vw, 64px); }
+.program-summary { font-weight: 650; color: #23334a; line-height: 1.55; }
+.program-showcase-list .program-shot {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+}
+.program-showcase-list .program-shot img { width: 132px; height: 84px; object-fit: contain; }
+.program-shot figcaption { margin: 0; }
+.program-shot figcaption a { color: var(--graphic-blue); }

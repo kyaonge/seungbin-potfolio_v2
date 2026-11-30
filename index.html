@@ -23,7 +23,7 @@
     </script>
 
     <!-- 파일 수정 후 배포할 때는 ?v= 값을 바꿔야 방문자 브라우저 캐시가 갱신됩니다 -->
-    <link rel="stylesheet" href="assets/css/portfolio.css?v=20261130-3">
+    <link rel="stylesheet" href="assets/css/portfolio.css?v=tools-preview-4">
     <script defer src="assets/intro/intro.js?v=20261130-3"></script>
     <script defer src="assets/intro/experience.js?v=20261130-3"></script>
 </head>
@@ -263,6 +263,42 @@
                     </div>
                 </section>
 
+                <section class="shinhan-banner-gallery banner-before-tools">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 40px; display: flex; align-items: center;">
+                    <span style="width: 8px; height: 30px; background: var(--shinhan-blue); margin-right: 15px;"></span>홍보용 배너 이미지
+                </h3>
+                <p style="margin-bottom: 30px; opacity: 0.7; font-weight: 500; line-height: 1.6;">
+                    * 카카오톡 플러스친구 & 내부 영업 앱(Biz+, 약 4천명 이용) 홍보용 배너로 제작 및 유통된 이미지 시안입니다.<br>
+                    * 각 카드 시안을 클릭하면 상세 내용을 1:1 확대 비율로 확인하실 수 있습니다.
+                </p>
+                <div class="ad-grid">
+                    <div class="ad-card" onclick="openModal('modal-sh-1')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh1.jpg" alt="배너 1" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 01</div></div>
+                    </div>
+                    <div class="ad-card" onclick="openModal('modal-sh-2')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh2.jpg" alt="배너 2" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 02</div></div>
+                    </div>
+                    <div class="ad-card" onclick="openModal('modal-sh-3')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh3.jpg" alt="배너 3" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 03</div></div>
+                    </div>
+                    <div class="ad-card" onclick="openModal('modal-sh-4')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh4.jpg" alt="배너 4" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 04</div></div>
+                    </div>
+                    <div class="ad-card" onclick="openModal('modal-sh-5')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh5.jpg" alt="배너 5" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 05</div></div>
+                    </div>
+                    <div class="ad-card" onclick="openModal('modal-sh-6')">
+                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh6.jpg" alt="배너 6" onerror="handleImageError(this)"></div>
+                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 06</div></div>
+                    </div>
+                </div>
+                </section>
+
                 <!-- 기술 5: Vibe Coding 내용 전문화 및 양식 통일 -->
                 <div class="tech-block vibe-tech-block">
                     <div class="tech-info full-width">
@@ -276,7 +312,8 @@
                             <article class="program-showcase">
                                 <div class="program-info">
                                     <span class="program-kicker">01 · Prompt Builder</span>
-                                    <h5>프롬프트 제작기<br>PromptMasterPortable.exe</h5>
+                                    <h5>프롬프트 제작기</h5>
+                                    <p class="program-summary">이미지와 설명을 입력하면 영상·이미지 제작용 프롬프트를 생성합니다.</p>
                                     <ul class="program-feature-list">
                                         <li>Google API(Gemini 기반)를 활용한 이미지 분석 및 이미지·영상 프롬프트 자동 생성</li>
                                         <li>문장 입력 시 영문 프롬프트 자동 생성</li>
@@ -288,8 +325,8 @@
                                 </div>
                                 <div class="program-gallery">
                                     <figure class="program-shot">
-                                        <img loading="lazy" decoding="async" src="program1 (2).png" alt="JSON 코드 형식 프롬프트 자동 생성 화면" onerror="handleImageError(this)">
-                                        <figcaption>JSON 코드 형식 프롬프트 자동 생성 및 세부 설정 변경·유지</figcaption>
+                                        <a href="program1 (2).png" target="_blank" rel="noopener noreferrer" aria-label="결과 화면 원본 열기"><img loading="lazy" decoding="async" src="program1 (2).png" alt="JSON 코드 형식 프롬프트 자동 생성 화면" onerror="handleImageError(this)"></a>
+                                        <figcaption>결과 화면 · <a href="program1 (2).png" target="_blank" rel="noopener noreferrer">원본 보기</a></figcaption>
                                     </figure>
                                 </div>
                             </article>
@@ -297,7 +334,8 @@
                             <article class="program-showcase">
                                 <div class="program-info">
                                     <span class="program-kicker">02 · Image Generator</span>
-                                    <h5>이미지 생성기<br>OpenAIImageStudio.exe</h5>
+                                    <h5>이미지 생성기</h5>
+                                    <p class="program-summary">프롬프트와 레퍼런스를 바탕으로 이미지를 생성하고 여러 작업을 관리합니다.</p>
                                     <ul class="program-feature-list">
                                         <li>OpenAI API 기반 ChatGPT 이미지 생성</li>
                                         <li>이미지 비율과 출력 형식 조정</li>
@@ -308,8 +346,8 @@
                                 </div>
                                 <div class="program-gallery">
                                     <figure class="program-shot">
-                                        <img loading="lazy" decoding="async" src="program2 (2).png" alt="이미지 자동 생성 및 알림 화면" onerror="handleImageError(this)">
-                                        <figcaption>이미지 자동 생성 및 알림(다중 작업 지원)</figcaption>
+                                        <a href="program2 (2).png" target="_blank" rel="noopener noreferrer" aria-label="결과 화면 원본 열기"><img loading="lazy" decoding="async" src="program2 (2).png" alt="이미지 자동 생성 및 알림 화면" onerror="handleImageError(this)"></a>
+                                        <figcaption>결과 화면 · <a href="program2 (2).png" target="_blank" rel="noopener noreferrer">원본 보기</a></figcaption>
                                     </figure>
                                 </div>
                             </article>
@@ -374,39 +412,7 @@
                         </figure>
                     </div>
                 </div>
-                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 40px; display: flex; align-items: center;">
-                    <span style="width: 8px; height: 30px; background: var(--shinhan-blue); margin-right: 15px;"></span>홍보용 배너 이미지
-                </h3>
-                <p style="margin-bottom: 30px; opacity: 0.7; font-weight: 500; line-height: 1.6;">
-                    * 카카오톡 플러스친구 & 내부 영업 앱(Biz+, 약 4천명 이용) 홍보용 배너로 제작 및 유통된 이미지 시안입니다.<br>
-                    * 각 카드 시안을 클릭하면 상세 내용을 1:1 확대 비율로 확인하실 수 있습니다.
-                </p>
-                <div class="ad-grid">
-                    <div class="ad-card" onclick="openModal('modal-sh-1')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh1.jpg" alt="배너 1" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 01</div></div>
-                    </div>
-                    <div class="ad-card" onclick="openModal('modal-sh-2')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh2.jpg" alt="배너 2" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 02</div></div>
-                    </div>
-                    <div class="ad-card" onclick="openModal('modal-sh-3')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh3.jpg" alt="배너 3" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 03</div></div>
-                    </div>
-                    <div class="ad-card" onclick="openModal('modal-sh-4')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh4.jpg" alt="배너 4" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 04</div></div>
-                    </div>
-                    <div class="ad-card" onclick="openModal('modal-sh-5')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh5.jpg" alt="배너 5" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 05</div></div>
-                    </div>
-                    <div class="ad-card" onclick="openModal('modal-sh-6')">
-                        <div class="ad-image"><img loading="lazy" decoding="async" src="assets/img/sh6.jpg" alt="배너 6" onerror="handleImageError(this)"></div>
-                        <div class="ad-footer"><div class="ad-title">홍보 배너 시안 06</div></div>
-                    </div>
-                </div>
+
             </div>
         </section>
     </div>
