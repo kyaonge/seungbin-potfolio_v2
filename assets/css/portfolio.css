@@ -2941,3 +2941,19 @@ body.intro-open { overflow: hidden; }
 .program-showcase-list .program-shot img { width: 132px; height: 84px; object-fit: contain; }
 .program-shot figcaption { margin: 0; }
 .program-shot figcaption a { color: var(--graphic-blue); }
+
+.production-examples {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(12px, 3vw, 40px);
+    width: min(1180px, 92%);
+    margin: clamp(28px, 5vw, 72px) auto;
+}
+#portfolio-content .production-examples > section {
+    min-width: 0;
+    margin: 0;
+    padding: 16px 0;
+}
+@media (max-width: 640px) {
+    .production-examples .retouch-previews { grid-template-columns: 1fr; }
+}
