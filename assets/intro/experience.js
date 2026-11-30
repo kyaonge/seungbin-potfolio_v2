@@ -28,9 +28,11 @@
             const image = make('img'); image.src = `assets/intro/icons/${icon}.svg`; image.alt = ''; b.append(image); return b;
         };
         const prev = button('arrow-left', '이전 영상'), next = button('arrow-right', '다음 영상');
+        prev.className = 'folder-edge folder-edge-prev';
+        next.className = 'folder-edge folder-edge-next';
         let active = 0;
         const update = () => {
-            const left = track.getBoundingClientRect().left;
+            const left = track.getBoundingClientRect().left + parseFloat(getComputedStyle(track).paddingLeft);
             let nearest = Infinity;
             cards.forEach((card, i) => { const distance = Math.abs(card.getBoundingClientRect().left - left); if (distance < nearest) {nearest = distance; active = i;} });
             cards.forEach((card, i) => card.classList.toggle('folder-active', i === active));
@@ -40,7 +42,7 @@
         };
         const move = delta => {
             const index = Math.max(0, Math.min(cards.length - 1, active + delta));
-            const offset = cards[index].getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft;
+            const offset = cards[index].getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft - parseFloat(getComputedStyle(track).paddingLeft);
             track.scrollTo({left: offset, behavior: reduced.matches ? 'instant' : 'smooth'});
         };
         prev.addEventListener('click', () => move(-1)); next.addEventListener('click', () => move(1));
@@ -51,9 +53,9 @@
         track.addEventListener('scroll', update, {passive: true});
         track.addEventListener('focusin', event => {
             const card = event.target.closest('.folder-card');
-            if (card) track.scrollTo({left: card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft, behavior: 'instant'});
+            if (card) track.scrollTo({left: card.getBoundingClientRect().left - track.getBoundingClientRect().left + track.scrollLeft - parseFloat(getComputedStyle(track).paddingLeft), behavior: 'instant'});
         });
-        controls.append(count, prev, next); shell.append(controls);
+        controls.append(count); shell.append(prev, next, controls);
         new ResizeObserver(update).observe(track); update();
     };
     [['.feature-work-grid', '대표 실무'], ['.additional-work-grid', '추가 실무']].forEach(([selector, label]) => {

@@ -2867,3 +2867,35 @@ body.intro-open { overflow: hidden; }
 .film-caption a, .ai-capability-tools a { color: var(--graphic-blue); text-underline-offset: 3px; }
 #portfolio-content { padding-top: var(--header-h); }
 #portfolio-content > .retouch-section { margin: 0; padding: clamp(32px, 5vw, 80px) max(5vw, calc((100vw - 1180px) / 2)); }
+
+/* Visible edge controls keep navigation beside the video cards. */
+.folder-carousel { position: relative; }
+.folder-edge {
+    position: absolute;
+    top: calc(50% - 30px);
+    z-index: 2;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 64px;
+    border: 1px solid #bac5e5;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 3px 12px #1112;
+    cursor: pointer;
+}
+.folder-edge-prev { left: 0; }
+.folder-edge-next { right: 0; }
+.folder-edge img { width: 24px; height: 24px; }
+.folder-edge:hover { background: #eaf0ff; border-color: #163bff; }
+.folder-edge:focus-visible { outline: 3px solid #163bff; outline-offset: 3px; }
+.folder-edge:disabled { visibility: hidden; }
+#portfolio-content .folder-track { padding-inline: 56px; scroll-padding-inline: 56px; }
+.program-showcase-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+.program-showcase-list .program-showcase { grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr auto; gap: 24px; padding: 24px; min-width: 0; }
+.program-showcase-list .program-gallery { grid-template-columns: minmax(0, 1fr); }
+@media (max-width: 760px) {
+    .program-showcase-list { grid-template-columns: minmax(0, 1fr); }
+    .folder-edge { width: 36px; height: 54px; }
+    #portfolio-content .folder-track { padding-inline: 40px; scroll-padding-inline: 40px; }
+}
