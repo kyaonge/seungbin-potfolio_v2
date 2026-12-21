@@ -23,7 +23,7 @@
     </script>
 
     <!-- 파일 수정 후 배포할 때는 ?v= 값을 바꿔야 방문자 브라우저 캐시가 갱신됩니다 -->
-    <link rel="stylesheet" href="assets/css/portfolio.css?v=paired-examples">
+    <link rel="stylesheet" href="assets/css/portfolio.css?v=automation-20261221">
     <script defer src="assets/intro/intro.js?v=20261130-3"></script>
     <script defer src="assets/intro/experience.js?v=20261130-3"></script>
 </head>
@@ -262,6 +262,44 @@
                         </div>
                     </div>
                 </section>
+
+                <div id="automation-shinhan" class="automation-block">
+                <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 24px; display: flex; align-items: center;">
+                    <span style="width: 8px; height: 30px; background: var(--shinhan-blue); margin-right: 15px;"></span>AI 자동화 · 바이럴 콘텐츠 채널
+                </h3>
+                <p class="auto-lead">AI 에이전트가 소재 추천부터 제작, 멀티 플랫폼 예약 발행까지 수행하는 <strong>자동화 콘텐츠 채널</strong>을 직접 기획·운영하고 있습니다. 캐릭터 IP와 고정 포맷으로 매일 같은 퀄리티의 바이럴 콘텐츠를 발행합니다.</p>
+                <div class="auto-grid">
+                    <article class="auto-card" data-case-search>
+                        <div class="auto-thumb" data-label="김쿠키 카드뉴스"><img loading="lazy" decoding="async" src="assets/img/auto-kimcookie.jpg" alt="김쿠키 카드뉴스 시안" onerror="handleImageError(this)"></div>
+                        <div class="auto-body">
+                            <span class="auto-kicker">Personal · Card News &amp; Shorts<span class="auto-status">운영 중</span></span>
+                            <h3>콘텐츠 소식 구워주는 김쿠키</h3>
+                            <p>웹툰·웹소설 소식을 매일 카드뉴스와 앵커 쇼츠로 자동 제작해 인스타·스레드·X·틱톡·유튜브에 예약 발행합니다.</p>
+                            <div class="auto-tags"><span>캐릭터 IP</span><span>매일 07:30·18:00 발행</span><span>OSMU</span></div>
+                            <div class="auto-links"><a href="https://www.youtube.com/@kimcookie_news" target="_blank" rel="noopener noreferrer">YouTube ↗</a></div>
+                        </div>
+                    </article>
+                    <article class="auto-card" data-case-search>
+                        <div class="auto-thumb" data-label="무름탐정사무소"><img loading="lazy" decoding="async" src="assets/img/auto-mureum.jpg" alt="무름탐정사무소 쇼츠 썸네일" onerror="handleImageError(this)"></div>
+                        <div class="auto-body">
+                            <span class="auto-kicker">Personal · Viral Shorts<span class="auto-status">운영 중</span></span>
+                            <h3>무름탐정사무소</h3>
+                            <p>"세상의 모든 '왜?'를 파헤치는, 무름!" 엉뚱한 원인 실화를 3D 미니어처 캐릭터로 풀어내는 일일 자동화 쇼츠 채널입니다.</p>
+                            <div class="auto-tags"><span>호기심 후킹</span><span>캐릭터 IP</span><span>멀티 플랫폼</span></div>
+                            <div class="auto-links"><a href="https://www.youtube.com/@mureum.office" target="_blank" rel="noopener noreferrer">YouTube ↗</a><a href="https://www.instagram.com/mureum.office" target="_blank" rel="noopener noreferrer">Instagram ↗</a></div>
+                        </div>
+                    </article>
+                    <article class="auto-card" data-case-search>
+                        <div class="auto-thumb" data-label="조직장 카드뉴스"><img loading="lazy" decoding="async" src="assets/img/auto-orgleader.jpg" alt="조직장 리크루팅 카드뉴스 시안" onerror="handleImageError(this)"></div>
+                        <div class="auto-body">
+                            <span class="auto-kicker">Shinhan · Recruiting Media<span class="auto-status">오픈 예정</span></span>
+                            <h3>조직장 리크루팅 카드뉴스 채널</h3>
+                            <p>직접 설계한 템플릿으로 정보형 카드뉴스를 자동 생성해, 조직장의 자연스러운 이직 관심을 유도하는 업무 채널입니다.</p>
+                            <div class="auto-tags"><span>간접 리쿠르팅</span><span>템플릿 자동화</span></div>
+                        </div>
+                    </article>
+                </div>
+                </div>
 
                 <section class="shinhan-banner-gallery banner-before-tools">
                 <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 40px; display: flex; align-items: center;">
@@ -686,7 +724,7 @@
     <script>
         // Keep navigation, search destinations and career selectors on the same mode map.
         const careerModes = {
-            shinhan: { label: '신한금융플러스', links: [['identity-shinhan', 'Identity'], ['projects-shinhan', 'Achievements'], ['media-shinhan', 'Videos & Images'], ['career-selector', 'Switch']] },
+            shinhan: { label: '신한금융플러스', links: [['identity-shinhan', 'Identity'], ['projects-shinhan', 'Achievements'], ['media-shinhan', 'Videos & Images'], ['automation-shinhan', 'Automation'], ['career-selector', 'Switch']] },
             storywiz: { label: 'KT Storywiz', links: [['identity-storywiz', '핵심 역량'], ['projects-storywiz', '업무 흐름'], ['storywiz-cases', '성과 사례'], ['skills-storywiz', '실무 도구'], ['portfolio-storywiz', '포트폴리오']] },
             academic: { label: '학부·대외활동', links: [['academic-awards', '공모전·수상'], ['academic-projects', '활동 사례'], ['portfolio-academic', '포트폴리오'], ['career-selector', '경력 선택']] }
         };
