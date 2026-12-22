@@ -2982,3 +2982,23 @@ body.intro-open { overflow: hidden; }
 @media (max-width: 960px) {
     .auto-grid { grid-template-columns: 1fr; max-width: 520px; }
 }
+
+/* 자동화 흐름도 · 채널 구분 */
+.auto-flow { list-style: none; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0 0 36px; padding: 0; counter-reset: none; }
+.auto-flow li { position: relative; display: flex; flex-direction: column; gap: 4px; padding: 18px 28px 18px 20px; background: #f4f7ff; border: 1px solid #d9e3f3; margin-right: -1px; }
+.auto-flow li:not(:last-child)::after { content: '→'; position: absolute; right: -11px; top: 50%; transform: translateY(-50%); z-index: 1; width: 22px; height: 22px; display: flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--shinhan-blue); color: #fff; font-size: 0.75rem; font-weight: 900; }
+.auto-flow-num { font-size: 0.72rem; font-weight: 900; color: var(--shinhan-blue); letter-spacing: 0.5px; }
+.auto-flow strong { font-size: 1rem; font-weight: 900; word-break: keep-all; }
+.auto-flow em { font-style: normal; font-size: 0.8rem; color: #5a6574; font-weight: 600; word-break: keep-all; }
+.auto-kicker { align-items: center; }
+.auto-badge { display: inline-block; padding: 4px 10px; font-size: 0.75rem; font-weight: 900; text-transform: none; }
+.auto-badge.personal { background: var(--shinhan-blue); color: #fff; }
+.auto-badge.work { background: #111; color: #fff; }
+.auto-spec { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 4px 0 0; font-size: 0.9rem; }
+.auto-spec dt { font-weight: 900; color: #8a93a3; font-size: 0.78rem; padding-top: 2px; }
+.auto-spec dd { margin: 0; font-weight: 700; color: #2a3340; word-break: keep-all; }
+@media (max-width: 960px) {
+    .auto-flow { grid-template-columns: 1fr 1fr; gap: 10px; }
+    .auto-flow li { margin-right: 0; }
+    .auto-flow li:not(:last-child)::after { display: none; }
+}
